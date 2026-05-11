@@ -1,0 +1,12 @@
+{
+  "name": "quotecraft-create-mcp",
+  "display_name": "QuoteCraft — AI Quote Art Generator",
+  "description": "Generate beautiful AI-powered quote art images from themes. Choose from motivational, love, success, and wisdom categories with 6 art styles, 8 color palettes, and multiple typography options. Perfect for social media, posters, and digital decor.",
+  "icon_url": "https://quotecraft.art/icon.png",
+  "repository": "https://github.com/crawde/mcp-quotecraft-create",
+  "homepage": "https://quotecraft.art",
+  "author": "Crawde",
+  "license": "MIT",
+  "categories": ["design", "art", "content-creation"],
+  "tags": ["quote-art", "motivational", "typography", "social-media", "canvas", "poster", "ai-quotes"]
+}

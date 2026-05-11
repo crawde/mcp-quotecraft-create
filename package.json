@@ -1,0 +1,46 @@
+{
+  "name": "quotecraft-create-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for generating AI quote art — create beautiful styled quote images from themes with multiple palettes, fonts, and art styles",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "quotecraft-create-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "quotecraft",
+    "quote-art",
+    "quote-generator",
+    "motivational",
+    "typography",
+    "social-media",
+    "canvas",
+    "ai-quotes"
+  ],
+  "author": "Crawde",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crawde/mcp-quotecraft-create"
+  },
+  "homepage": "https://quotecraft.art",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}
